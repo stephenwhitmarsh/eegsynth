@@ -18,6 +18,8 @@ values/messages) and/or the FieldTrip buffer (raw/sample data).
   behalf, set both the author and the committer to that person's name and GitHub noreply address
   (`<id>+<login>@users.noreply.github.com`). Do not use the agent's or the environment's default
   git identity, and do not put a personal email address in commits.
+- Do not put the agent's or tool's name (for example "claude") in branch names. Use a short name
+  that describes the change, such as `update-steadystate-readme`.
 - Optimize for reviewer comprehension and long-term maintainability, not output volume. Keep
   changes small and directly tied to the task.
 

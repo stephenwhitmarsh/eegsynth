@@ -14,6 +14,10 @@ values/messages) and/or the FieldTrip buffer (raw/sample data).
 
 - The human opening a pull request is the author and is responsible for every line. Do not add
   AI co-authorship trailers to commits, and do not paste agent-written text into issues or PRs.
+- Commits are authored by the human responsible for the change. When committing on their
+  behalf, set both the author and the committer to that person's name and GitHub noreply address
+  (`<id>+<login>@users.noreply.github.com`). Do not use the agent's or the environment's default
+  git identity, and do not put a personal email address in commits.
 - Optimize for reviewer comprehension and long-term maintainability, not output volume. Keep
   changes small and directly tied to the task.
 
